@@ -1,0 +1,12 @@
+name: (chatgpt project}-GPT
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - requests
+  - pyyaml
+  - python-frontmatter
+  - python-dotenv
+  - rich          # optional: pretty CLI output
+  - click         # optional: nicer CLI handling
+  - pip

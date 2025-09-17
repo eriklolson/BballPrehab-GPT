@@ -1,0 +1,11 @@
+joplin:
+  base_url: "http://127.0.0.1:41184"
+  token: ""   # set via .env if needed
+
+project:
+  title: "BballPrehab-GPT"
+  slug: "BballPrehab-GPT"
+
+sync:
+  export_dir: "./_export"
+  archive_dir: "./_export/_archive"
